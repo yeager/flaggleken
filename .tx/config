@@ -1,0 +1,8 @@
+[main]
+host = https://www.transifex.com
+
+[o:danielnylander:p:flaggleken:r:flaggleken-pot]
+file_filter = po/<lang>.po
+source_file = po/flaggleken.pot
+source_lang = en
+type = PO
