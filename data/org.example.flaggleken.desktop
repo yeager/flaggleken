@@ -1,0 +1,12 @@
+[Desktop Entry]
+Name=Flag Explorer
+Name[sv]=Flaggleken
+Comment=Learn world flags through fun games and exploration
+Comment[sv]=Lär dig världens flaggor genom roliga spel och utforskning
+Exec=flaggleken
+Icon=org.example.flaggleken
+Terminal=false
+Type=Application
+Categories=Education;Geography;Game;
+Keywords=flags;geography;countries;world;learning;quiz;
+StartupNotify=true

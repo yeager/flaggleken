@@ -1,0 +1,489 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-02-23 09:20+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: flaggleken/src/main.py:25
+msgid "Nordic Countries"
+msgstr ""
+
+#: flaggleken/src/main.py:29
+msgid "Sweden"
+msgstr ""
+
+#: flaggleken/src/main.py:31
+msgid "Stockholm"
+msgstr ""
+
+#: flaggleken/src/main.py:32
+msgid "Home of IKEA and meatballs!"
+msgstr ""
+
+#: flaggleken/src/main.py:35
+msgid "Norway"
+msgstr ""
+
+#: flaggleken/src/main.py:37
+msgid "Oslo"
+msgstr ""
+
+#: flaggleken/src/main.py:38
+msgid "Famous for fjords and northern lights!"
+msgstr ""
+
+#: flaggleken/src/main.py:41
+msgid "Denmark"
+msgstr ""
+
+#: flaggleken/src/main.py:43
+msgid "Copenhagen"
+msgstr ""
+
+#: flaggleken/src/main.py:44
+msgid "Land of LEGO and fairy tales!"
+msgstr ""
+
+#: flaggleken/src/main.py:47
+msgid "Finland"
+msgstr ""
+
+#: flaggleken/src/main.py:49
+msgid "Helsinki"
+msgstr ""
+
+#: flaggleken/src/main.py:50
+msgid "Country of saunas and reindeer!"
+msgstr ""
+
+#: flaggleken/src/main.py:53
+msgid "Iceland"
+msgstr ""
+
+#: flaggleken/src/main.py:55
+msgid "Reykjavik"
+msgstr ""
+
+#: flaggleken/src/main.py:56
+msgid "Island of volcanoes and geysers!"
+msgstr ""
+
+#: flaggleken/src/main.py:61
+msgid "European Countries"
+msgstr ""
+
+#: flaggleken/src/main.py:65
+msgid "Germany"
+msgstr ""
+
+#: flaggleken/src/main.py:67
+msgid "Berlin"
+msgstr ""
+
+#: flaggleken/src/main.py:68
+msgid "Famous for cars and Oktoberfest!"
+msgstr ""
+
+#: flaggleken/src/main.py:71
+msgid "France"
+msgstr ""
+
+#: flaggleken/src/main.py:73
+msgid "Paris"
+msgstr ""
+
+#: flaggleken/src/main.py:74
+msgid "Home of the Eiffel Tower!"
+msgstr ""
+
+#: flaggleken/src/main.py:77
+msgid "Italy"
+msgstr ""
+
+#: flaggleken/src/main.py:79
+msgid "Rome"
+msgstr ""
+
+#: flaggleken/src/main.py:80
+msgid "Birthplace of pizza and pasta!"
+msgstr ""
+
+#: flaggleken/src/main.py:83
+msgid "Spain"
+msgstr ""
+
+#: flaggleken/src/main.py:85
+msgid "Madrid"
+msgstr ""
+
+#: flaggleken/src/main.py:86
+msgid "Land of flamenco and paella!"
+msgstr ""
+
+#: flaggleken/src/main.py:89
+msgid "Netherlands"
+msgstr ""
+
+#: flaggleken/src/main.py:91
+msgid "Amsterdam"
+msgstr ""
+
+#: flaggleken/src/main.py:92
+msgid "Country of tulips and windmills!"
+msgstr ""
+
+#: flaggleken/src/main.py:95
+msgid "United Kingdom"
+msgstr ""
+
+#: flaggleken/src/main.py:97
+msgid "London"
+msgstr ""
+
+#: flaggleken/src/main.py:98
+msgid "Home of Big Ben and tea time!"
+msgstr ""
+
+#: flaggleken/src/main.py:101
+msgid "Switzerland"
+msgstr ""
+
+#: flaggleken/src/main.py:103
+msgid "Bern"
+msgstr ""
+
+#: flaggleken/src/main.py:104
+msgid "Famous for chocolate and mountains!"
+msgstr ""
+
+#: flaggleken/src/main.py:107
+msgid "Austria"
+msgstr ""
+
+#: flaggleken/src/main.py:109
+msgid "Vienna"
+msgstr ""
+
+#: flaggleken/src/main.py:110
+msgid "Land of classical music and Mozart!"
+msgstr ""
+
+#: flaggleken/src/main.py:115
+msgid "World Countries"
+msgstr ""
+
+#: flaggleken/src/main.py:119
+msgid "United States"
+msgstr ""
+
+#: flaggleken/src/main.py:121
+msgid "Washington D.C."
+msgstr ""
+
+#: flaggleken/src/main.py:122
+msgid "Land of Hollywood and hamburgers!"
+msgstr ""
+
+#: flaggleken/src/main.py:125
+msgid "Canada"
+msgstr ""
+
+#: flaggleken/src/main.py:127
+msgid "Ottawa"
+msgstr ""
+
+#: flaggleken/src/main.py:128
+msgid "Famous for maple syrup and hockey!"
+msgstr ""
+
+#: flaggleken/src/main.py:131
+msgid "Japan"
+msgstr ""
+
+#: flaggleken/src/main.py:133
+msgid "Tokyo"
+msgstr ""
+
+#: flaggleken/src/main.py:134
+msgid "Land of sushi and anime!"
+msgstr ""
+
+#: flaggleken/src/main.py:137
+msgid "Australia"
+msgstr ""
+
+#: flaggleken/src/main.py:139
+msgid "Canberra"
+msgstr ""
+
+#: flaggleken/src/main.py:140
+msgid "Home of kangaroos and koalas!"
+msgstr ""
+
+#: flaggleken/src/main.py:143
+msgid "Brazil"
+msgstr ""
+
+#: flaggleken/src/main.py:145
+msgid "Brasília"
+msgstr ""
+
+#: flaggleken/src/main.py:146
+msgid "Famous for carnival and football!"
+msgstr ""
+
+#: flaggleken/src/main.py:149
+msgid "China"
+msgstr ""
+
+#: flaggleken/src/main.py:151
+msgid "Beijing"
+msgstr ""
+
+#: flaggleken/src/main.py:152
+msgid "Home of the Great Wall!"
+msgstr ""
+
+#: flaggleken/src/main.py:155
+msgid "India"
+msgstr ""
+
+#: flaggleken/src/main.py:157
+msgid "New Delhi"
+msgstr ""
+
+#: flaggleken/src/main.py:158
+msgid "Land of spices and the Taj Mahal!"
+msgstr ""
+
+#: flaggleken/src/main.py:161
+msgid "South Africa"
+msgstr ""
+
+#: flaggleken/src/main.py:163
+msgid "Cape Town"
+msgstr ""
+
+#: flaggleken/src/main.py:164
+msgid "Rainbow nation with amazing wildlife!"
+msgstr ""
+
+#: flaggleken/src/main.py:237
+msgid "Nordic Explorer 🏔️"
+msgstr ""
+
+#: flaggleken/src/main.py:238
+msgid "Learn all Nordic flags"
+msgstr ""
+
+#: flaggleken/src/main.py:243
+msgid "European Expert 🏰"
+msgstr ""
+
+#: flaggleken/src/main.py:244
+msgid "Master all European flags"
+msgstr ""
+
+#: flaggleken/src/main.py:249
+msgid "World Traveler 🌍"
+msgstr ""
+
+#: flaggleken/src/main.py:250
+msgid "Explore flags from around the world"
+msgstr ""
+
+#: flaggleken/src/main.py:255
+msgid "Perfect Streak ⚡"
+msgstr ""
+
+#: flaggleken/src/main.py:256
+msgid "Get 10 correct answers in a row"
+msgstr ""
+
+#: flaggleken/src/main.py:261
+msgid "Flag Master 👑"
+msgstr ""
+
+#: flaggleken/src/main.py:262
+msgid "Complete all regions"
+msgstr ""
+
+#: flaggleken/src/main.py:440
+msgid "🔊 Read Fun Fact"
+msgstr ""
+
+#: flaggleken/src/main.py:447
+msgid "Next Question"
+msgstr ""
+
+#: flaggleken/src/main.py:464
+msgid "Question"
+msgstr ""
+
+#: flaggleken/src/main.py:514
+msgid "Which country has this flag?"
+msgstr ""
+
+#: flaggleken/src/main.py:520
+msgid "Find the flag of:"
+msgstr ""
+
+#: flaggleken/src/main.py:566 flaggleken/src/main.py:995
+msgid "Capital"
+msgstr ""
+
+#: flaggleken/src/main.py:597
+msgid "Amazing! You're a flag expert!"
+msgstr ""
+
+#: flaggleken/src/main.py:600
+msgid "Great job! Keep learning!"
+msgstr ""
+
+#: flaggleken/src/main.py:603
+msgid "Good work! Practice makes perfect!"
+msgstr ""
+
+#: flaggleken/src/main.py:606
+msgid "Nice try! Every expert was once a beginner!"
+msgstr ""
+
+#: flaggleken/src/main.py:613
+msgid "Correct"
+msgstr ""
+
+#: flaggleken/src/main.py:631 flaggleken/src/main.py:1073
+msgid "Flag Explorer"
+msgstr ""
+
+#: flaggleken/src/main.py:663 flaggleken/src/main.py:674
+#: flaggleken/src/main.py:1038
+msgid "Achievements"
+msgstr ""
+
+#: flaggleken/src/main.py:675
+msgid "About"
+msgstr ""
+
+#: flaggleken/src/main.py:706
+msgid "Explore World Flags!"
+msgstr ""
+
+#: flaggleken/src/main.py:711
+msgid "Learn flags from different regions around the world"
+msgstr ""
+
+#: flaggleken/src/main.py:751
+msgid "countries"
+msgstr ""
+
+#: flaggleken/src/main.py:778
+msgid "Back to Regions"
+msgstr ""
+
+#: flaggleken/src/main.py:785
+msgid "Choose Activity"
+msgstr ""
+
+#: flaggleken/src/main.py:797
+msgid "🎯 Easy Quiz"
+msgstr ""
+
+#: flaggleken/src/main.py:797
+msgid "2 choices, learn basics"
+msgstr ""
+
+#: flaggleken/src/main.py:800
+msgid "🎮 Medium Quiz"
+msgstr ""
+
+#: flaggleken/src/main.py:800
+msgid "4 choices, more challenge"
+msgstr ""
+
+#: flaggleken/src/main.py:803
+msgid "🔥 Hard Quiz"
+msgstr ""
+
+#: flaggleken/src/main.py:803
+msgid "6 choices, expert level"
+msgstr ""
+
+#: flaggleken/src/main.py:811
+msgid "📚 Learn Mode"
+msgstr ""
+
+#: flaggleken/src/main.py:811
+msgid "Explore flags and facts"
+msgstr ""
+
+#: flaggleken/src/main.py:874 flaggleken/src/main.py:918
+msgid "Back"
+msgstr ""
+
+#: flaggleken/src/main.py:879
+msgid "Quiz"
+msgstr ""
+
+#: flaggleken/src/main.py:923
+msgid "Learn"
+msgstr ""
+
+#: flaggleken/src/main.py:954
+msgid "🔊 Read Aloud"
+msgstr ""
+
+#: flaggleken/src/main.py:964
+msgid "Previous"
+msgstr ""
+
+#: flaggleken/src/main.py:972
+msgid "Next"
+msgstr ""
+
+#: flaggleken/src/main.py:1051
+msgid "Unlocked"
+msgstr ""
+
+#: flaggleken/src/main.py:1054
+msgid "Awesome!"
+msgstr ""
+
+#: flaggleken/src/main.py:1062
+msgid "Achievement Unlocked! 🎉"
+msgstr ""
+
+#: flaggleken/src/main.py:1065
+msgid "Fantastic!"
+msgstr ""
+
+#: flaggleken/src/main.py:1077
+msgid "Learn world flags through fun games and exploration"
+msgstr ""
+
+#: flaggleken/src/main.py:1109
+msgid "Welcome to Flag Explorer! 🌍"
+msgstr ""
+
+#: flaggleken/src/main.py:1110
+msgid ""
+"Discover flags from around the world! Learn about different countries, their "
+"capitals, and fun facts. Can you unlock all achievements?"
+msgstr ""
+
+#: flaggleken/src/main.py:1112
+msgid "Let's Explore!"
+msgstr ""
