@@ -5,7 +5,7 @@ gi.require_version('Gtk', '4.0')
 gi.require_version('Adw', '1')
 gi.require_version('Gst', '1.0')
 
-import gtk, adw, gst, os, sys, json, requests, subprocess, tempfile, random
+import os, sys, json, requests, subprocess, tempfile, random
 from gi.repository import Gtk, Adw, GObject, Gio, Gdk, GdkPixbuf, Gst
 from pathlib import Path
 import gettext
