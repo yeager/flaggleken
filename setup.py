@@ -3,6 +3,8 @@
 from setuptools import setup, find_packages
 
 setup(
+    data_files=[("share/icons/hicolor/scalable/apps", ['data/icons/org.example.flaggleken.svg']),
+                ("share/applications", ['data/org.example.flaggleken.desktop'])],
     name="skoldagen",
     version="1.0.0",
     description="School Day Builder - Visual school schedule builder for children",
